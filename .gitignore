@@ -1,0 +1,28 @@
+# Android Studio / local settings
+.idea/
+*.iml
+local.properties
+.gradle/
+.kotlin/
+**/build/
+.externalNativeBuild/
+.cxx/
+
+# Test sources are not part of this assignment
+**/src/test/
+**/src/androidTest/
+
+# Build outputs, keys, local secrets
+*.apk
+*.aab
+*.jks
+*.keystore
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+
+# Local screenshots
+/*.png
+/screenshots/
